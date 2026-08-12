@@ -1,0 +1,13 @@
+[project]
+name = "gem-automation"
+version = "0.1.0"
+description = "Login automation helper for GeM (assisted, stops at CAPTCHA) and GRA/VA (fully automated) portals."
+requires-python = ">=3.10"
+dependencies = [
+    "easyocr>=1.7.2",
+    "playwright>=1.45.0",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+package = false
